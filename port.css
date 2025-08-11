@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+img{
+    width: 100px;
+}
+header{
+    background-image: url(https://i.pinimg.com/736x/0b/93/fe/0b93fe5c2eff9eb358a285458d508058.jpg);
+    background-size: cover;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+
+}
+.background-container{
+     background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.327)),
+    url(https://images.indianexpress.com/2023/07/chithra2.jpg);
+  background-size: cover;
+  background-position: center;
+  color: white;
+  height: 750px;
+  padding: 100px 20px;
+}
+/* smoky background */
+.background-container:hover {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://images.indianexpress.com/2023/07/chithra2.jpg); /* Replace with your image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    transition: all 0.5s ease-in-out;
+}
+
+.background-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.067); /* Initial semi-transparent white */
+    opacity: 0;
+    z-index: 1;
+    pointer-events: none;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.background-container:hover::before {
+    opacity: 0.5; /* Increased opacity on hover for the smoky effect */
+    animation: smoke 3s infinite ease-in-out;
+}
+
+@keyframes smoke {
+    0% {
+        opacity: 0.1;
+        transform: translateY(-10px) scale(1.1);
+    }
+    50% {
+        opacity: 0.4;
+        transform: translateY(10px) scale(1);
+    }
+    100% {
+        opacity: 0.1;
+        transform: translateY(-10px) scale(1.1);
+    }
+}
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    margin: auto;
+    height: 90px;
+
+}
+
+ul li{
+     display: inline-block;
+     list-style: none;
+     margin: 5px;
+     margin-left: 50px;
+}
+ul li a{
+    text-decoration: none;
+    font-weight: bold;
+}
+ul li a:hover{
+    color: brown;
+}
+.info{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.info span{
+    color: aqua;
+    font-size: 30px;
+}
+p{
+  font-size: large;  
+  font-family: 'Times New Roman', Times, serif;
+  text-align: justify;
+}
+pre{
+    text-decoration: underline;
+    margin: 5px;   
+}
+.h2{
+    text-align: center;
+    background-color:black;
+    color: white;
+    padding: 10px;
+
+}
+.box{
+    padding: 50px;
+    justify-content: space-evenly;
+    background-color: rgba(255, 0, 0, 0.36);
+    background-image: url(https://img.freepik.com/premium-photo/abstract-art-background-light-blue-white-colors-watercolor-painting-canvas-with-sky-gradient-fragment-artwork-paper-with-clouds-pattern-texture-backdrop-macro_113767-4949.jpg);
+    background-size: cover;
+    
+}
+.box:hover{
+  font-weight: bold;
+  background: linear-gradient(skyblue);
+
+}
+.class{
+    font-size: large;
+    border: 2px solid black ;
+    padding: 50px;
+    margin-left: 2px;
+    margin-right: 2px;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/024/188/122/non_2x/abstract-blue-watercolor-waves-background-watercolor-texture-illustration-vector.jpg);
+    background-size: cover;
+    transition: all 0.8s;
+}
+.class:hover{
+  background-position: bottom;
+}
+.box1 span{
+    color: brown ;
+    font-weight: bold;
+    
+}
+.box1{
+    display: flex;
+    text-align: justify;
+    flex-direction: row;
+    height: 300px
+
+}
+.image img{
+  width: 500px;
+  height: 400px;
+object-fit: cover;
+} 
+.image img:hover{
+  background-color: rgba(220, 20, 60, 0.63);
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px grey;
+  border-radius: 10%;
+  opacity: 0.9;
+}
+/* From Uiverse.io by vinodjangid07 */ 
+.card {
+  width: fit-content;
+  height: fit-content;
+  background-color: rgb(238, 238, 238);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 35px;
+  gap: 360px;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.39);
+}
+
+/* for all social containers*/
+.socialContainer {
+  width: 90px;
+  height: 70px;
+  background-color:black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  overflow: hidden;
+  transition-duration: 0.3s;
+}
+/* instagram*/
+.containerOne:hover {
+  background:linear-gradient( rgb(119, 43, 226)50%,rgb(226, 43, 134));
+  transition-duration: .3s;
+}
+/* twitter*/
+.containerTwo:hover {
+  background-color: #00acee;
+  transition-duration: .3s;
+}
+/* youtube*/
+.containerThree:hover {
+  background-color: red;
+  transition-duration: .3s;
+}
+/* Whatsapp*/
+.containerFour:hover {
+  background-color: rgba(0, 128, 43, 0.758);
+  transition-duration: .3s;
+}
+
+.socialContainer:active {
+  transform: scale(0.9);
+  transition-duration: .3s;
+}
+
+.socialSvg {
+  width: 17px;
+}
+
+.socialSvg path {
+  fill: rgb(255, 255, 255);
+}
+
+.socialContainer:hover .socialSvg {
+  animation: slide-in-top 0.3s both;
+}
+
+@keyframes slide-in-top {
+  0% {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+/* media query */
+@media screen and (max-width:480px) {
+   *{margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   }
+   header{
+    width: 480px;
+   }
+   .navbar{
+    width: 480px;
+    margin: 0;
+    padding: 0;
+   }
+   main{
+    height: auto;
+    width: 400px;
+   }
+   .box{
+    width: 480px;
+    height: auto;
+   }
+   .box1{
+    width: 480px;
+    height: auto;
+   }
+   .image{
+    width: 480px;
+    height: auto;
+   }
+   .card{
+    width: 480px;
+   }
+}
